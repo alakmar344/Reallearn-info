@@ -3,8 +3,8 @@ import Icon from './Icon'
 import { useTheme } from '../theme'
 
 const THEME_LABELS = {
-  paper: { label: 'Paper', icon: 'sun' },
-  ink: { label: 'Ink', icon: 'moon' },
+  paper: { label: 'Light', icon: 'sun' },
+  ink: { label: 'Dark', icon: 'moon' },
 }
 
 const LINKS = [
@@ -143,7 +143,7 @@ export default function Header() {
             </div>
 
             <a
-              href="https://reallearn.site"
+              href="https://www.reallearn.site"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:inline-flex items-center font-display font-extrabold text-[13px] uppercase tracking-wide"
@@ -161,7 +161,7 @@ export default function Header() {
               Get Started
             </a>
             <a
-              href="https://reallearn.site"
+              href="https://www.reallearn.site"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Get started with RealLearn AI"
@@ -229,7 +229,7 @@ export default function Header() {
             <div className="pt-3 flex items-center justify-between gap-3">
               <ThemeSwitch theme={theme} setTheme={setTheme} themes={themes} />
               <a
-                href="https://reallearn.site"
+                href="https://www.reallearn.site"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-action"

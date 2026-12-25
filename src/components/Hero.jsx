@@ -19,7 +19,7 @@ const BOTTOM_ITEMS = [
   { icon: 'book-open', label: '3-Stage Lessons' },
   { icon: 'lock', label: 'Quiz-Gated Mastery' },
   { icon: 'globe', label: '63 Languages' },
-  { icon: 'trophy', label: 'XP & 56 Badges' },
+  { icon: 'trophy', label: 'Diplomas & Hall of Fame' },
 ]
 
 /** Line-art open book + volt burst, drawn to echo the reference illustration. */
@@ -100,9 +100,9 @@ export default function Hero() {
     e.preventDefault()
     const query = prompt.trim()
     if (query) {
-      window.location.href = `https://reallearn.site?q=${encodeURIComponent(query)}&mode=${mode}`
+      window.location.href = `https://www.reallearn.site?q=${encodeURIComponent(query)}&mode=${mode}`
     } else {
-      window.location.href = 'https://reallearn.site'
+      window.location.href = 'https://www.reallearn.site'
     }
   }
 
@@ -123,7 +123,7 @@ export default function Hero() {
               <span className="corner-ticks inline-block" style={{ padding: 6 }}>
                 <span className="sticker tag-rotate">
                   <span aria-hidden="true" style={{ fontSize: 13 }}>✳</span>
-                  AI Learning Platform
+                  B#$%*! University
                 </span>
               </span>
             </Reveal>
@@ -141,18 +141,18 @@ export default function Hero() {
             </Reveal>
 
             <Reveal delay={0.12} as="p" style={{ fontSize: 'clamp(15px, 1.6vw, 17px)', color: 'var(--text-secondary)', margin: '20px 0 24px', maxWidth: '52ch', lineHeight: 1.6 }}>
-              RealLearn turns any confusing question into a structured 3-stage interactive journey —{' '}
+              RealLearn turns any question into a quiz-verified lesson —{' '}
               <strong style={{ color: 'var(--text-primary)', fontWeight: 700 }}>
-                Foundation → Mechanism → Real World
+                Fast (Official Diploma) or Explain (Master&rsquo;s Degree)
               </strong>{' '}
-              — with fun mini-quizzes, 63 languages, and live news. Free and ad-free.
+              — with Confidence Calibration, 63 languages, and live news. Free, ad-free, and tracker-free.
             </Reveal>
 
             <Reveal delay={0.16}>
               <div className="flex flex-wrap items-center gap-3" style={{ marginBottom: 18 }}>
                 <form onSubmit={handleQuickAsk} className="flex flex-wrap items-center gap-2.5" style={{ flex: '1 1 auto', minWidth: 0 }}>
                   <button type="submit" className="btn btn-primary" style={{ minHeight: 50 }}>
-                    Start learning <span aria-hidden="true">↗</span>
+                    Enroll free (13+) <span aria-hidden="true">↗</span>
                   </button>
                   <a href="#try" className="btn btn-ghost" style={{ minHeight: 50 }}>
                     Try mini lesson <span aria-hidden="true">↗</span>
@@ -185,7 +185,7 @@ export default function Hero() {
                       color: mode === 'explain' ? '#131315' : 'var(--text-secondary)',
                     }}
                   >
-                    ✦ Explain Mode (3-Step Mastery)
+                    ✦ Explain Mode (Master&rsquo;s Degree)
                   </button>
                   <button
                     type="button"
@@ -199,7 +199,7 @@ export default function Hero() {
                       color: mode === 'fast' ? '#131315' : 'var(--text-secondary)',
                     }}
                   >
-                    ⚡ Fast Mode (Quick Summary)
+                    ⚡ Fast Mode (Official Diploma)
                   </button>
                 </div>
                 <form

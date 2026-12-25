@@ -3,12 +3,12 @@
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://reallearn.site/</loc>
-    <lastmod>2026-09-06</lastmod>
+    <loc>https://www.reallearn.site/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://reallearn.site/og-image.svg</image:loc>
+      <image:loc>https://www.reallearn.site/og-image.svg</image:loc>
       <image:title>RealLearn AI — The World Is Your Textbook</image:title>
       <image:caption>Stop searching for answers. Start truly understanding.</image:caption>
     </image:image>

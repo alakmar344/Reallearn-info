@@ -4,33 +4,33 @@ import Icon from './Icon'
 const STEPS = [
   {
     icon: 'message',
-    title: 'Ask or Speak Anything',
-    desc: 'Type any tricky homework problem, curious thought, or tap the microphone to ask with your voice.',
+    title: 'Enroll at the Admissions Desk',
+    desc: 'Complete the 13+ age check, legal consent, and free Google sign-in (or browse /topics guides without logging in).',
   },
   {
     icon: 'sliders',
-    title: 'Choose Level & Language',
-    desc: 'Pick your preferred language (63 global languages) and your difficulty tier (Class 6-8, 9-10, or College/Pro).',
+    title: 'Pick Mode, Level & Language',
+    desc: 'Type or speak your question, pick Fast (Official Diploma) or Explain (Master\u2019s Degree), 63 languages, and 3 difficulty levels.',
   },
   {
     icon: 'book-open',
     title: 'Part 1: Build Intuition',
-    desc: 'Read a clear, intuitive foundation powered by relatable analogies that make complex topics feel simple.',
+    desc: 'Read a clear foundation with everyday analogies, a gentle reading timer, and on-device Listen read-aloud.',
   },
   {
     icon: 'lock',
-    title: 'Pass Checkpoint Quizzes',
-    desc: 'Take a quick 2-question quiz to test your comprehension. Score 100% to unlock Part 2 (The Mechanism).',
+    title: 'Bet & Pass Checkpoint Quizzes',
+    desc: 'Bet Guessing, Fairly sure, or Certain on each answer, then score 100% on 2-question quizzes to unlock the next part.',
   },
   {
     icon: 'newspaper',
     title: 'Part 3: Real-World Context',
-    desc: 'See how the concept applies to modern technology, fresh live news headlines, and daily life.',
+    desc: 'See live news labelled \u201cFrom today\u2019s news\u201d alongside AI-suggested reading flagged for verification.',
   },
   {
     icon: 'trophy',
-    title: 'Level Up & Keep Streaks',
-    desc: 'Earn XP, unlock 56 badges, protect your streak with streak freezes, and save lessons to your private library.',
+    title: 'Graduate & Share Certificates',
+    desc: 'Track earned degrees in Hall of Fame, roasts in Hall of Shame, 7 XP titles, streaks (up to 2 freezes), and IG-ready PNG exports.',
   },
 ]
 
