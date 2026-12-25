@@ -152,10 +152,10 @@ export default function Book3D() {
             })}
           </div>
 
-          {/* Verifiable Sources */}
+          {/* Honest Sources */}
           <div className="flex flex-wrap items-center justify-between gap-2 pt-3 text-[11px]" style={{ borderTop: '1px solid var(--border-subtle)' }}>
             <span className="font-mono" style={{ color: 'var(--text-secondary)' }}>
-              Verifiable Sources:
+              {currentStage.id === 'part3' ? 'From today\u2019s news (illustrative):' : 'AI-suggested further reading:'}
             </span>
             <div className="flex flex-wrap gap-2">
               {currentStage.sources.map((src) => (

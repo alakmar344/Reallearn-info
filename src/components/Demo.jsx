@@ -70,7 +70,7 @@ export default function Demo() {
               <div className="flex items-center gap-2">
                 <span className="inline-block" style={{ width: 9, height: 9, borderRadius: 999, background: 'var(--lime-deep)' }} aria-hidden="true" />
                 <span className="chip text-xs font-mono font-bold">
-                  {demoMode === 'explain' ? 'Part 01 · Foundation Checkpoint' : 'Fast Mode · Summary Checkpoint'}
+                  {demoMode === 'explain' ? 'Explain · Foundation Checkpoint (Master\u2019s)' : 'Fast Mode · Checkpoint (Official Diploma)'}
                 </span>
               </div>
               <span className="flex items-center gap-1.5 text-xs font-mono font-bold uppercase" style={{ letterSpacing: '0.08em', color: 'var(--text-accent-strong)' }}>

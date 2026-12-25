@@ -32,66 +32,66 @@ const AUDIENCES = [
 const COMPARISONS = [
   {
     feature: 'Learning Roadmap',
-    reallearn: '3-Part Spine (Intuition → Mechanism → Real World)',
+    reallearn: 'Fast (1 round \u2192 Diploma) or Explain (3 parts \u2192 Master\u2019s)',
     chatbot: 'Single unstructured wall of text',
     search: 'Dozens of scattered links & blog posts',
   },
   {
-    feature: 'Memory & Retention',
-    reallearn: 'Active Recall Checkpoint Quizzes (100% Mastery)',
-    chatbot: 'Zero testing (passive reading, 80% forgotten)',
+    feature: 'Memory & Calibration',
+    reallearn: '100% Quiz Gate + Confidence Calibration (Blind Spots & Lucky Guesses)',
+    chatbot: 'Zero testing (passive reading)',
     search: 'None (skimming through web pages)',
   },
   {
     feature: 'Native Multilingual',
-    reallearn: '63 Global Languages with cultural tone',
+    reallearn: '63 Global Languages natively generated (incl. RTL)',
     chatbot: 'Often English-biased or awkward literal translation',
     search: 'Hit-or-miss language availability',
   },
   {
-    feature: 'Real-World Relevance',
-    reallearn: 'Grounded with fresh live news in Part 3',
-    chatbot: 'Static training cutoff dates',
+    feature: 'Sources & Grounding',
+    reallearn: 'Live news (\u201cFrom today\u2019s news\u201d) + AI links flagged honestly',
+    chatbot: 'Often blurs training memory and citations',
     search: 'Cluttered with SEO articles and sponsored ads',
   },
   {
-    feature: 'Motivation & Habits',
-    reallearn: 'Daily Streaks, XP, Levels & 56 Badges',
+    feature: 'Credentials & Habits',
+    reallearn: 'Hall of Fame & Shame, 7 XP titles, streaks & IG PNG certificates',
     chatbot: 'No progress tracking or habit building',
     search: 'No learning progression',
   },
   {
     feature: 'Privacy & Distractions',
-    reallearn: '100% On-Device, Ad-Free & Distraction-Free',
-    chatbot: 'Stores conversations on external servers',
-    search: 'Heavy user tracking and aggressive banner ads',
+    reallearn: 'Ad-free, tracker-free; history & calibration in browser storage',
+    chatbot: 'Often stores chats and uses tracking analytics',
+    search: 'Heavy user tracking and banner ads',
   },
 ]
 
 const FAQS = [
   {
-    q: 'Is RealLearn AI free to use?',
-    a: 'Yes! RealLearn AI is completely free to use and 100% ad-free. Anyone with a curious mind can start exploring and learning immediately without paywalls or subscriptions.',
+    q: 'Is RealLearn AI free and private?',
+    a: 'Yes. RealLearn AI is 100% free, ad-free, and has zero analytics or tracking pixels. Your lesson history, preferences, and calibration ledger stay in browser storage. Generating lessons requires a free Google sign-in via the Admissions Desk (ages 13+, with parental acknowledgment for 13\u201317); the public /topics Knowledge Hub needs no login.',
   },
   {
-    q: 'How does the 3-step method help me understand faster?',
-    a: 'Most tools dump complex formulas and technical terms all at once. RealLearn breaks learning into three intuitive stages: first building simple intuition (The Foundation), then exploring the inner machinery (The Mechanism), and finally showing why it matters today (The Real World).',
+    q: 'What is the difference between Fast Mode and Explain Mode?',
+    a: 'Fast Mode delivers 1 direct round + 1 two-question quiz and awards an Official Diploma. Explain Mode builds a 3-part lesson (Foundation \u2192 Mechanism \u2192 Real World) with 3 two-question quizzes and awards a Master\u2019s Degree.',
   },
   {
-    q: 'Why are quizzes required to unlock the next part?',
-    a: 'Cognitive science shows that "active recall" (answering quick questions) is up to 3x more effective than passive reading. By answering 2 quick questions, you prove to yourself that you understand the concept before moving forward — locking knowledge into long-term memory.',
+    q: 'How do Confidence Calibration and the Hall of Fame & Shame work?',
+    a: 'Before locking in every quiz answer, you bet Guessing (~30%), Fairly sure (~70%), or Certain (~95%). RealLearn tracks your 0\u2013100 know-what-you-know score on-device, flagging Blind Spots (certain & wrong) and Lucky Guesses (guess & right). Your Hall of Fame groups degrees across 5 faculties; your Hall of Shame roasts unfinished lessons, blunders, wrong attempts, and broken streaks (the legacy 56-badge grid was retired).',
   },
   {
     q: 'Which languages are supported?',
-    a: 'RealLearn supports 63 global languages. Lessons are crafted directly in your chosen language with natural phrasing — never translated after the fact.',
+    a: 'RealLearn supports 63 global languages generated natively (never machine-translated), including RTL layout for Urdu, Arabic, Hebrew, and Persian.',
   },
   {
     q: 'Can I listen to lessons or speak my questions?',
-    a: 'Yes! RealLearn features built-in speech recognition (tap the microphone to ask questions aloud) and natural audio narration so you can listen to lessons like a personalized podcast on the go.',
+    a: 'Yes. Voice input uses your browser\u2019s built-in SpeechRecognition API (or its vendor speech service), while read-aloud runs on-device via W3C Web Speech API speechSynthesis \u2014 sending zero lesson text or audio to Microsoft or external voice providers.',
   },
   {
-    q: 'What topics can I ask about?',
-    a: 'Anything under the sun! From Physics, Biology, Chemistry, and Mathematics to Economics, World History, Psychology, Philosophy, Artificial Intelligence, and Space Exploration. The world is your textbook!',
+    q: 'Are lesson sources verified?',
+    a: 'Sources are labelled honestly: live-news links attached by the server via Serper API are marked \u201cFrom today\u2019s news\u201d, while model-written links are marked \u201cFurther reading (AI-suggested, check before you rely on it)\u201d. AI-generated content can still be wrong \u2014 verify important facts.',
   },
 ]
 

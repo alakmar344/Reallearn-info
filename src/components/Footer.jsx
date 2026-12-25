@@ -2,8 +2,10 @@ import Reveal from './Reveal'
 import Icon from './Icon'
 
 const EXTERNAL_LINKS = [
-  { t: 'Live App (reallearn.site)', href: 'https://reallearn.site/', icon: 'globe' },
-  { t: 'GitHub Repository', href: 'https://github.com/alakmar344/Real-learn', icon: 'file-text' },
+  { t: 'Live App (reallearn.site)', href: 'https://www.reallearn.site/', icon: 'globe' },
+  { t: 'Knowledge Hub (31 Guides)', href: 'https://www.reallearn.site/topics', icon: 'book-open' },
+  { t: 'System Status', href: 'https://www.reallearn.site/status', icon: 'zap' },
+  { t: 'Legal & Privacy', href: 'https://www.reallearn.site/legal', icon: 'shield' },
   { t: 'Demo Video', href: 'https://youtu.be/zehBGs-xBC0', icon: 'film' },
   { t: 'Product Hunt', href: 'https://www.producthunt.com/products/reallearn-the-world-is-your-textbook', icon: 'rocket' },
 ]
@@ -32,8 +34,8 @@ export default function Footer() {
         </Reveal>
 
         <Reveal delay={0.08} className="flex flex-wrap items-center justify-center gap-3 mb-8">
-          <a className="btn btn-action" href="https://reallearn.site" target="_blank" rel="noopener noreferrer">
-            Start Learning Free ↗
+          <a className="btn btn-action" href="https://www.reallearn.site" target="_blank" rel="noopener noreferrer">
+            Enroll Free (13+) ↗
           </a>
           <a
             className="btn"
@@ -78,12 +80,12 @@ export default function Footer() {
           style={{ color: 'rgba(255,255,255,0.65)', letterSpacing: '0.08em', borderTop: '1px solid rgba(255,255,255,0.2)', paddingTop: 26, maxWidth: 980 }}
         >
           <span>RealLearn AI</span>
-          <span>The World Is Your Textbook</span>
+          <span>B#$%*! University</span>
           <span>63 Global Languages</span>
-          <span>100% Free & Ad-Free</span>
+          <span>Free · Ad-Free · Tracker-Free</span>
         </div>
         <p className="font-mono text-[11px]" style={{ color: 'rgba(255,255,255,0.45)', marginTop: 12 }}>
-          © {new Date().getFullYear()} RealLearn. The world is your textbook.
+          © {new Date().getFullYear()} RealLearn. AI-generated — verify with pros.
         </p>
       </div>
     </footer>

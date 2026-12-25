@@ -1,4 +1,4 @@
-# robots.txt — RealLearn AI (https://reallearn.site)
+# robots.txt — RealLearn AI (https://www.reallearn.site)
 # All crawlers welcome; nothing is disallowed.
 User-agent: *
 Allow: /
@@ -41,4 +41,4 @@ Allow: /
 User-agent: Meta-WebIndexer
 Allow: /
 
-Sitemap: https://reallearn.site/sitemap.xml
+Sitemap: https://www.reallearn.site/sitemap.xml
